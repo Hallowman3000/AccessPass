@@ -1,0 +1,6 @@
+{
+  "name": "AccessPass Resident",
+  "description": "Minimalist, secure digital access management client for residential estates and gated communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
