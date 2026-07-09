@@ -1,0 +1,6 @@
+{
+  "name": "AccessPass Security",
+  "description": "High-contrast, offline-resilient digital gate access terminal for residential estates and gated communities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
